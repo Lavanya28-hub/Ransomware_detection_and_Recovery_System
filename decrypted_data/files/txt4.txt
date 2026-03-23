@@ -1,0 +1,6 @@
+Cybersecurity involves protecting systems, networks, and data from digital attacks like malware, ransomware, and phishing. Key areas include network, cloud, application, and endpoint security, aiming to ensure data confidentiality and system integrity. Best practices include using strong passwords, multifactor authentication, and keeping software updated. 
+Core Cybersecurity Domains (Types of Security)
+Network Security: Secures traffic via firewalls, VPNs, and network segmentation to block unauthorized access.
+Cloud Security: Protects data and services hosted in the cloud, utilizing encryption and access controls.
+Endpoint Security: Secures devices like laptops and phones using antivirus and Endpoint Detection & Response (EDR).
+Application Security: Focuses on secure coding and testing to prevent vulnerabilities in software.

@@ -1,0 +1,16 @@
+Key Threats to Data
+Malware: Malicious software including viruses and worms.
+Ransomware: Encrypts data, demanding payment for restoration.
+Phishing: Tricking users into revealing sensitive information.
+Data Breaches: Unauthorized access stealing sensitive information. 
+Best Practices for Protection
+Use Strong, Unique Passwords: Avoid reusing passwords across different sites.
+Enable Multi-Factor Authentication (MFA): Adds a critical layer of security.
+Keep Software Updated: Regularly patch systems to fix vulnerabilities.
+Be Cautious of Links/Downloads: Avoid phishing by verifying sources.
+Backup Data: Regularly back up important files to prevent data loss. 
+Core Principles
+The foundation of cybersecurity relies on the "CIA Triad": 
+Confidentiality: Ensuring only authorized users access data.
+Integrity: Maintaining the accuracy and trustworthiness of data.
+Availability: Ensuring data is accessible when needed. 

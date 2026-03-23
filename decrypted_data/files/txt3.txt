@@ -1,0 +1,5 @@
+Cybersecurity is the practice of protecting digital devices, networks, and sensitive data from threats like hacking, malware, and phishing. Also known as Information Security (INFOSEC), Information Assurance (IA), or System Security.
+
+Protects systems, networks, and personal information
+Uses security tools, policies, and safe online practices
+Prevents data theft, system damage, and unauthorized access
