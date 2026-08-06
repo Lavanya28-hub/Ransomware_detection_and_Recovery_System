@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+
+# Sensitive files
+key
+key1.txt
+
+# Generated folders
+decrypted_data/
+encrypted_folder/
+extracted_data/
+output/
+uploads/
+workdir/
+
+# Temp/system
+system_file5/
+system_folder/
+
+# Archives
+*.zip
+
+# Optional
+# images/
+# ml/*.pkl
+# ml/*.h5
